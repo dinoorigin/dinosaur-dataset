@@ -1,0 +1,101 @@
+name,period,diet,group,continent,length_min_m,length_max_m,weight_min_kg,weight_max_kg,url
+Acrocanthosaurus,Cretaceous,Carnivore,Theropoda,North America,10,11.5,4500,6500,https://dinoorigin.com/dinosaurs/acrocanthosaurus
+Albertosaurus,Cretaceous,Carnivore,Theropoda,North America,8,9.5,1800,2500,https://dinoorigin.com/dinosaurs/albertosaurus
+Allosaurus,Jurassic,Carnivore,Theropoda,North America,8.5,9.7,1800,2700,https://dinoorigin.com/dinosaurs/allosaurus
+Amargasaurus,Cretaceous,Herbivore,Sauropodomorpha,South America,8.5,10,2500,4000,https://dinoorigin.com/dinosaurs/amargasaurus
+Ankylosaurus,Cretaceous,Herbivore,Ankylosauria,North America,7.5,8,4800,6000,https://dinoorigin.com/dinosaurs/ankylosaurus
+Anzu,Cretaceous,Omnivore,Theropoda,North America,3,3.5,200,300,https://dinoorigin.com/dinosaurs/anzu
+Apatosaurus,Jurassic,Herbivore,Sauropodomorpha,North America,21,23,18000,28000,https://dinoorigin.com/dinosaurs/apatosaurus
+Archaeopteryx,Jurassic,Carnivore,Theropoda,Europe,0.4,0.5,0.5,1,https://dinoorigin.com/dinosaurs/archaeopteryx
+Argentinosaurus,Cretaceous,Herbivore,Sauropodomorpha,South America,30,35,65000,80000,https://dinoorigin.com/dinosaurs/argentinosaurus
+Australovenator,Cretaceous,Carnivore,Theropoda,Australia & Oceania,5.5,6,300,500,https://dinoorigin.com/dinosaurs/australovenator
+Barosaurus,Jurassic,Herbivore,Sauropodomorpha,North America,24,27,18000,26000,https://dinoorigin.com/dinosaurs/barosaurus
+Baryonyx,Cretaceous,Piscivore,Theropoda,Europe,7.5,9.5,1200,2000,https://dinoorigin.com/dinosaurs/baryonyx
+Borealopelta,Cretaceous,Herbivore,Ankylosauria,North America,5,5.5,1200,1500,https://dinoorigin.com/dinosaurs/borealopelta
+Brachiosaurus,Jurassic,Herbivore,Sauropodomorpha,North America,22,26,28000,40000,https://dinoorigin.com/dinosaurs/brachiosaurus
+Brontosaurus,Jurassic,Herbivore,Sauropodomorpha,North America,20,22,15000,23000,https://dinoorigin.com/dinosaurs/brontosaurus
+Camarasaurus,Jurassic,Herbivore,Sauropodomorpha,North America,15,18,12000,20000,https://dinoorigin.com/dinosaurs/camarasaurus
+Carcharodontosaurus,Cretaceous,Carnivore,Theropoda,Africa,11.5,13,6000,9000,https://dinoorigin.com/dinosaurs/carcharodontosaurus
+Carnotaurus,Cretaceous,Carnivore,Theropoda,South America,7.5,8.5,1300,2100,https://dinoorigin.com/dinosaurs/carnotaurus
+Caudipteryx,Cretaceous,Omnivore,Theropoda,Asia,0.8,1,3,5,https://dinoorigin.com/dinosaurs/caudipteryx
+Centrosaurus,Cretaceous,Herbivore,Ceratopsia,North America,5.5,6,2000,3000,https://dinoorigin.com/dinosaurs/centrosaurus
+Ceratosaurus,Jurassic,Carnivore,Theropoda,North America,5.5,7,500,1000,https://dinoorigin.com/dinosaurs/ceratosaurus
+Ceratosuchops,Cretaceous,Piscivore,Theropoda,Europe,8,9,1500,2200,https://dinoorigin.com/dinosaurs/ceratosuchops
+Cetiosaurus,Jurassic,Herbivore,Sauropodomorpha,Europe,14,16,10000,15000,https://dinoorigin.com/dinosaurs/cetiosaurus
+Chindesaurus,Triassic,Carnivore,Theropoda,North America,2,2.4,20,35,https://dinoorigin.com/dinosaurs/chindesaurus
+Coelophysis,Triassic,Carnivore,Theropoda,North America,2.5,3,15,25,https://dinoorigin.com/dinosaurs/coelophysis
+Compsognathus,Jurassic,Carnivore,Theropoda,Europe,0.9,1.1,2,3.5,https://dinoorigin.com/dinosaurs/compsognathus
+Concavenator,Cretaceous,Carnivore,Theropoda,Europe,5.5,6,350,500,https://dinoorigin.com/dinosaurs/concavenator
+Corythosaurus,Cretaceous,Herbivore,Ornithopoda,North America,8.5,10,3000,4500,https://dinoorigin.com/dinosaurs/corythosaurus
+Cryolophosaurus,Jurassic,Carnivore,Theropoda,Antarctica,6,7.5,450,600,https://dinoorigin.com/dinosaurs/cryolophosaurus
+Deinonychus,Cretaceous,Carnivore,Theropoda,North America,3,3.4,70,100,https://dinoorigin.com/dinosaurs/deinonychus
+Diabloceratops,Cretaceous,Herbivore,Ceratopsia,North America,4.5,5.5,1500,2000,https://dinoorigin.com/dinosaurs/diabloceratops
+Dicraeosaurus,Jurassic,Herbivore,Sauropodomorpha,Africa,12,14,4000,6000,https://dinoorigin.com/dinosaurs/dicraeosaurus
+Dilophosaurus,Jurassic,Carnivore,Theropoda,North America,6.5,7.2,350,500,https://dinoorigin.com/dinosaurs/dilophosaurus
+Diplodocus,Jurassic,Herbivore,Sauropodomorpha,North America,24,27,12000,16000,https://dinoorigin.com/dinosaurs/diplodocus
+Dreadnoughtus,Cretaceous,Herbivore,Sauropodomorpha,South America,24,26,35000,49000,https://dinoorigin.com/dinosaurs/dreadnoughtus
+Dromaeosaurus,Cretaceous,Carnivore,Theropoda,North America,1.8,2,15,20,https://dinoorigin.com/dinosaurs/dromaeosaurus
+Dryosaurus,Jurassic,Herbivore,Ornithopoda,North America,3,4.2,70,120,https://dinoorigin.com/dinosaurs/dryosaurus
+Edmontosaurus,Cretaceous,Herbivore,Ornithopoda,North America,11,13.5,4000,8500,https://dinoorigin.com/dinosaurs/edmontosaurus
+Eoraptor,Triassic,Omnivore,Sauropodomorpha,South America,0.9,1.2,4,8,https://dinoorigin.com/dinosaurs/eoraptor
+Euoplocephalus,Cretaceous,Herbivore,Ankylosauria,North America,5.5,6,2000,2700,https://dinoorigin.com/dinosaurs/euoplocephalus
+Gallimimus,Cretaceous,Omnivore,Theropoda,Asia,5,6,400,500,https://dinoorigin.com/dinosaurs/gallimimus
+Gargoyleosaurus,Jurassic,Herbivore,Ankylosauria,North America,3,3.8,500,800,https://dinoorigin.com/dinosaurs/gargoyleosaurus
+Gasosaurus,Jurassic,Carnivore,Theropoda,Asia,3.5,4,150,300,https://dinoorigin.com/dinosaurs/gasosaurus
+Giganotosaurus,Cretaceous,Carnivore,Theropoda,South America,12.2,13,7000,8800,https://dinoorigin.com/dinosaurs/giganotosaurus
+Giraffatitan,Jurassic,Herbivore,Sauropodomorpha,Africa,22,25,30000,45000,https://dinoorigin.com/dinosaurs/giraffatitan
+Guanlong,Jurassic,Carnivore,Theropoda,Asia,2.8,3.2,65,100,https://dinoorigin.com/dinosaurs/guanlong
+Herrerasaurus,Triassic,Carnivore,Theropoda,South America,3,4.5,180,350,https://dinoorigin.com/dinosaurs/herrerasaurus
+Hesperosaurus,Jurassic,Herbivore,Stegosauria,North America,6,7,1800,2800,https://dinoorigin.com/dinosaurs/hesperosaurus
+Huayangosaurus,Jurassic,Herbivore,Stegosauria,Asia,4,4.5,800,1200,https://dinoorigin.com/dinosaurs/huayangosaurus
+Iguanodon,Cretaceous,Herbivore,Ornithopoda,Europe,9,11,3000,4500,https://dinoorigin.com/dinosaurs/iguanodon
+Kentrosaurus,Jurassic,Herbivore,Stegosauria,Africa,4,5,700,1200,https://dinoorigin.com/dinosaurs/kentrosaurus
+Liliensternus,Triassic,Carnivore,Theropoda,Europe,4.5,5.5,120,200,https://dinoorigin.com/dinosaurs/liliensternus
+Maiasaura,Cretaceous,Herbivore,Ornithopoda,North America,8,9,2500,4000,https://dinoorigin.com/dinosaurs/maiasaura
+Majungasaurus,Cretaceous,Carnivore,Theropoda,Africa,6,7,1000,1500,https://dinoorigin.com/dinosaurs/majungasaurus
+Mamenchisaurus,Jurassic,Herbivore,Sauropodomorpha,Asia,20,26,15000,27000,https://dinoorigin.com/dinosaurs/mamenchisaurus
+Mapusaurus,Cretaceous,Carnivore,Theropoda,South America,11.5,12.6,4000,5500,https://dinoorigin.com/dinosaurs/mapusaurus
+Megalosaurus,Jurassic,Carnivore,Theropoda,Europe,6,8,800,1400,https://dinoorigin.com/dinosaurs/megalosaurus
+Melanorosaurus,Triassic,Herbivore,Sauropodomorpha,Africa,7,8.5,1800,3200,https://dinoorigin.com/dinosaurs/melanorosaurus
+Metriacanthosaurus,Jurassic,Carnivore,Theropoda,Europe,7,8,900,1200,https://dinoorigin.com/dinosaurs/metriacanthosaurus
+Microraptor,Cretaceous,Carnivore,Theropoda,Asia,0.7,0.9,0.8,1.5,https://dinoorigin.com/dinosaurs/microraptor
+Minmi,Cretaceous,Herbivore,Ankylosauria,Australia & Oceania,2.5,3,250,400,https://dinoorigin.com/dinosaurs/minmi
+Miragaia,Jurassic,Herbivore,Stegosauria,Europe,5.5,6.5,1500,2200,https://dinoorigin.com/dinosaurs/miragaia
+Monolophosaurus,Jurassic,Carnivore,Theropoda,Asia,5,5.8,450,700,https://dinoorigin.com/dinosaurs/monolophosaurus
+Muttaburrasaurus,Cretaceous,Herbivore,Ornithopoda,Australia & Oceania,7.5,8.5,2500,3500,https://dinoorigin.com/dinosaurs/muttaburrasaurus
+Nigersaurus,Cretaceous,Herbivore,Sauropodomorpha,Africa,8.5,9.5,3500,4500,https://dinoorigin.com/dinosaurs/nigersaurus
+Ouranosaurus,Cretaceous,Herbivore,Ornithopoda,Africa,7,8.3,2000,3500,https://dinoorigin.com/dinosaurs/ouranosaurus
+Oviraptor,Cretaceous,Omnivore,Theropoda,Asia,1.5,2,25,40,https://dinoorigin.com/dinosaurs/oviraptor
+Pachycephalosaurus,Cretaceous,Herbivore,Pachycephalosauria,North America,4.2,4.8,400,600,https://dinoorigin.com/dinosaurs/pachycephalosaurus
+Pachyrhinosaurus,Cretaceous,Herbivore,Ceratopsia,North America,6,8,3000,4500,https://dinoorigin.com/dinosaurs/pachyrhinosaurus
+Parasaurolophus,Cretaceous,Herbivore,Ornithopoda,North America,9,10,2500,3500,https://dinoorigin.com/dinosaurs/parasaurolophus
+Patagotitan,Cretaceous,Herbivore,Sauropodomorpha,South America,35,37.5,50000,65000,https://dinoorigin.com/dinosaurs/patagotitan
+Plateosaurus,Triassic,Herbivore,Sauropodomorpha,Europe,5,10,1000,4000,https://dinoorigin.com/dinosaurs/plateosaurus
+Prenocephale,Cretaceous,Herbivore,Pachycephalosauria,Asia,2,2.4,30,50,https://dinoorigin.com/dinosaurs/prenocephale
+Protoceratops,Cretaceous,Herbivore,Ceratopsia,Asia,1.8,2.5,100,180,https://dinoorigin.com/dinosaurs/protoceratops
+Psittacosaurus,Cretaceous,Herbivore,Ceratopsia,Asia,1.5,2,20,35,https://dinoorigin.com/dinosaurs/psittacosaurus
+Riojasaurus,Triassic,Herbivore,Sauropodomorpha,South America,6,10,1500,3000,https://dinoorigin.com/dinosaurs/riojasaurus
+Shunosaurus,Jurassic,Herbivore,Sauropodomorpha,Asia,9,11,3000,5000,https://dinoorigin.com/dinosaurs/shunosaurus
+Sinornithosaurus,Cretaceous,Carnivore,Theropoda,Asia,1,1.2,2,3.5,https://dinoorigin.com/dinosaurs/sinornithosaurus
+Sinraptor,Jurassic,Carnivore,Theropoda,Asia,7,7.6,1000,1400,https://dinoorigin.com/dinosaurs/sinraptor
+Spinosaurus,Cretaceous,Piscivore,Theropoda,Africa,13,14.5,6500,8000,https://dinoorigin.com/dinosaurs/spinosaurus
+Staurikosaurus,Triassic,Carnivore,Theropoda,South America,2,2.5,25,40,https://dinoorigin.com/dinosaurs/staurikosaurus
+Stegoceras,Cretaceous,Herbivore,Pachycephalosauria,North America,1.8,2.2,25,40,https://dinoorigin.com/dinosaurs/stegoceras
+Stegosaurus,Jurassic,Herbivore,Stegosauria,North America,7,9,3800,5500,https://dinoorigin.com/dinosaurs/stegosaurus
+Struthiomimus,Cretaceous,Omnivore,Theropoda,North America,3.5,4.3,150,200,https://dinoorigin.com/dinosaurs/struthiomimus
+Styracosaurus,Cretaceous,Herbivore,Ceratopsia,North America,5,5.8,2500,3200,https://dinoorigin.com/dinosaurs/styracosaurus
+Suchomimus,Cretaceous,Piscivore,Theropoda,Africa,9.5,11,2500,4000,https://dinoorigin.com/dinosaurs/suchomimus
+Tarbosaurus,Cretaceous,Carnivore,Theropoda,Asia,10,12,4000,5500,https://dinoorigin.com/dinosaurs/tarbosaurus
+Tenontosaurus,Cretaceous,Herbivore,Ornithopoda,North America,6,7,1000,2000,https://dinoorigin.com/dinosaurs/tenontosaurus
+Thecodontosaurus,Triassic,Herbivore,Sauropodomorpha,Europe,1.5,2.1,10,20,https://dinoorigin.com/dinosaurs/thecodontosaurus
+Therizinosaurus,Cretaceous,Herbivore,Theropoda,Asia,9,10.5,4000,5500,https://dinoorigin.com/dinosaurs/therizinosaurus
+Torosaurus,Cretaceous,Herbivore,Ceratopsia,North America,7.5,9,4500,6500,https://dinoorigin.com/dinosaurs/torosaurus
+Torvosaurus,Jurassic,Carnivore,Theropoda,North America,9,10.5,2000,3500,https://dinoorigin.com/dinosaurs/torvosaurus
+Triceratops,Cretaceous,Herbivore,Ceratopsia,North America,7.9,9,6000,9000,https://dinoorigin.com/dinosaurs/triceratops
+Troodon,Cretaceous,Omnivore,Theropoda,North America,2,2.5,40,50,https://dinoorigin.com/dinosaurs/troodon
+Tuojiangosaurus,Jurassic,Herbivore,Stegosauria,Asia,6.5,7.2,2000,3000,https://dinoorigin.com/dinosaurs/tuojiangosaurus
+Tyrannosaurus rex,Cretaceous,Carnivore,Theropoda,North America,11.8,12.8,7500,9500,https://dinoorigin.com/dinosaurs/tyrannosaurus-rex
+Utahraptor,Cretaceous,Carnivore,Theropoda,North America,5,6,400,600,https://dinoorigin.com/dinosaurs/utahraptor
+Velociraptor,Cretaceous,Carnivore,Theropoda,Asia,1.8,2.1,15,20,https://dinoorigin.com/dinosaurs/velociraptor
+Vulcanodon,Jurassic,Herbivore,Sauropodomorpha,Africa,6,7.5,3000,4500,https://dinoorigin.com/dinosaurs/vulcanodon
+Yangchuanosaurus,Jurassic,Carnivore,Theropoda,Asia,8,10.8,2000,3500,https://dinoorigin.com/dinosaurs/yangchuanosaurus
