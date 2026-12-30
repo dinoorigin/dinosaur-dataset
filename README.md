@@ -35,9 +35,15 @@ The data is in [`dinosaurs-100.csv`](dinosaurs-100.csv).
 - How does weight grow with length? Try a log scale.
 - Which dinosaurs were shorter than an adult person is tall?
 
+## See the dinosaurs
+
+- [All 100 dinosaurs, A to Z](https://dinoorigin.com/dinosaurs), with a picture and facts for each one
+- [Size comparison tool](https://dinoorigin.com/size-comparison), to draw up to six dinosaurs next to a person
+- [Compare two dinosaurs](https://dinoorigin.com/compare), side by side
+
 ## Full version
 
-The full table, with pronunciation, name meaning, height, discovery year and sources, is free on [DinoOrigin](https://dinoorigin.com/data). Found a mistake? Write to dinoorigin9@gmail.com.
+The full table, with pronunciation, name meaning, height, discovery year and sources, is free on the [dataset page](https://dinoorigin.com/data) of [DinoOrigin](https://dinoorigin.com). Found a mistake? Write to dinoorigin9@gmail.com.
 
 ## Cite this data
 
