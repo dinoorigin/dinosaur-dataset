@@ -40,6 +40,7 @@ The data is in [`dinosaurs-100.csv`](dinosaurs-100.csv).
 - [All 100 dinosaurs, A to Z](https://dinoorigin.com/dinosaurs), with a picture and facts for each one
 - [Size comparison tool](https://dinoorigin.com/size-comparison), to draw up to six dinosaurs next to a person
 - [Compare two dinosaurs](https://dinoorigin.com/compare), side by side
+- [Dinosaur games and quizzes](https://dinoorigin.com/games), to test what you know
 
 ## Full version
 
